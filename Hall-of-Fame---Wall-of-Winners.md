@@ -1,0 +1,1 @@
+A few people have mentioned the idea of a "Hall of Fame" for people that implement SSO especially well. Not yet sure the best way to incorporate that, but if people want to add entries to the list, this is the place.
